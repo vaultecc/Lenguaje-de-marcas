@@ -1,0 +1,118 @@
+body {
+    background: #FFFFFC;
+    text-align: center;
+    justify-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+}
+
+header {
+    position: fixed;
+    background-color: #6A7B76;
+    border: solid 5px;
+    min-height: 10%;
+    width: 60%;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.redes {
+    display: flex;
+    align-items: center;
+    img {
+        max-width: 50px;
+    }
+}
+
+h1 {
+    text-align: center;
+}
+
+div {
+margin: auto;
+}
+
+html { /*Sirve par auqe cuando pulsemos un enlace no se mueva la pagina hacia abajo*/
+    scroll-padding-top: 120px;
+}
+
+.flexbox {
+    display: flex;
+    width: 100%;
+    padding-top: 100px;
+}
+
+.contenido {
+    position: relative;
+    width: 100%;
+    height: 800px;
+    margin-top: 30px;
+}
+
+.indice {
+    font-size: 50px;
+    position: absolute;
+    top: 5%;
+    bottom: 5%;
+    left: 3%;
+    width: 30%;
+    height: 700px;
+    h2 {
+            font-size: 50px;
+    }
+    ul {
+        font-size: 40px;
+        font-family: 'Times New Roman', Times, serif;
+        color: #040303;
+        list-style: none;
+    }
+    li {
+        margin-bottom: 9%;
+    }
+    a {
+        color: #6A7B76;
+        text-decoration: none;
+        &:hover {
+            color: #3A4E48;
+        }
+    }
+}
+
+.info1 {
+    position: absolute;
+    right: 25%;
+    top: 5%;
+    width: 30%;
+    height: 400px;
+    border: solid 2px;
+    overflow-y: auto;
+    p {
+        font-size: 21px;
+    }
+}
+
+.imagenes {
+    position: absolute;
+    right: 5%;
+    bottom: 1%;
+    width: 30%;
+    height: 400px;
+    overflow-y: auto;
+h2 {
+    padding-top: 0px;
+}
+img {
+    padding-bottom: 0px;
+    width: 100%;
+    height: 100%;
+}
+}
+
+section { display: none; }/*Hace que solo se muestre la seccion que hemos pulsado*/
+section:target { display: block; }
+
+.fin {
+    margin-top: 100px;
+    width: 100%;
+    display: block;
+}

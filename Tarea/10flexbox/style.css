@@ -1,0 +1,160 @@
+body {
+    background: cornsilk;
+    flex-direction: column;
+    display: flex;
+}
+
+.caja1{
+    display: flex;
+    margin: auto;
+    background:whitesmoke;
+    width: 500px;
+    height:400px;
+    border: solid;
+    border-color: red;
+    text-align: center;
+}
+.caja1 p {
+    color: wheat;
+    text-align: center;
+    font-size: 40px;
+}
+
+.columna1 {
+    background-color: blueviolet;
+}
+.columna2 {
+    background-color: blue;
+}
+.columna3 {
+    background-color: green;
+}
+.columna4 {
+    background-color: yellow;
+}
+.columna5 {
+    background-color: orange;
+}
+.columna6 {
+    background-color: red;
+}
+.columna7 {
+    background-color: pink;
+}
+.columna8 {
+    background-color: grey;
+}
+.columna9 {
+    background-color: purple;
+}
+.columna10 {
+    background-color: palevioletred;
+}
+
+
+.caja2{
+    display: flex;
+    margin: auto;
+    background:whitesmoke;
+    width: 500px;
+    height:400px;
+    border: solid;
+    border-color: red;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.caja2 p {
+    color: wheat;
+    font-size: 40px;
+    margin: 0;
+}
+
+.fila4 {
+    background-color: yellow;
+    width: 100%;
+    flex: 1;
+}
+.fila5 {
+    background-color: orange;
+    width: 100%;
+    flex: 1;
+}
+.fila6 {
+    background-color: red;
+    width: 100%;
+        flex: 1;
+}
+.fila7 {
+    background-color: pink;
+    width: 100%;
+        flex: 1;
+}
+.fila8 {
+    background-color: grey;
+        width: 100%;
+        flex: 1;
+}
+.fila9 {
+    background-color: purple;
+        width: 100%;
+        flex: 1;
+}
+.fila10 {
+    background-color: palevioletred;
+        width: 100%;
+        flex: 1;
+}
+
+.caja3{
+    display: flex;
+    margin: auto;
+    margin-top: 20px;
+    background:whitesmoke;
+    width: 500px;
+    height:400px;
+    border: solid;
+    border-color: red;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.caja3 p {
+    color: wheat;
+    font-size: 40px;
+}
+
+.caja3 div {
+    width: 33%;
+}
+
+.cajitas1 {
+    background-color: blueviolet;
+}
+.cajitas2 {
+    background-color: blue;
+}
+.cajitas3 {
+    background-color: green;
+}
+.cajitas4 {
+    background-color: yellow;
+}
+.cajitas5 {
+    background-color: orange;
+}
+.cajitas6 {
+    background-color: red;
+}
+.cajitas7 {
+    background-color: pink;
+}
+.cajitas8 {
+    background-color: grey;
+}
+.cajitas9 {
+    background-color: purple;
+}
+.cajitas10 {
+    background-color: palevioletred;
+}
