@@ -1,0 +1,184 @@
+/* ========== ESTILOS COMUNES ========== */
+
+* {
+    box-sizing: border-box; /* El borde y el padding cuentan dentro del tamaño */
+}
+
+body {
+    margin: 0;
+}
+
+h1, h2 {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+/* La caja es el contenedor (el padre) de todos los ejercicios */
+.caja {
+    display: flex; /* Activa flexbox: los hijos se ponen en fila */
+    border: 5px solid red;
+}
+
+/* Los divs que están dentro de la caja (los hijos) */
+.caja div {
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    padding: 5px;
+}
+
+/* Un color para cada número */
+.c1  { background-color: #1abc9c; }
+.c2  { background-color: #3498db; }
+.c3  { background-color: #9b59b6; }
+.c4  { background-color: #34495e; }
+.c5  { background-color: #f1c40f; }
+.c6  { background-color: #e67e22; }
+.c7  { background-color: #e74c3c; }
+.c8  { background-color: #bdc3c7; }
+.c9  { background-color: #2ecc71; }
+.c10 { background-color: #16a085; }
+
+
+/* ========== EJERCICIO 1 ========== */
+/* Con display: flex ya salen en fila y se estiran a lo alto */
+.ejercicio1 {
+    height: 100vh; /* 100vh = todo el alto del navegador */
+}
+
+
+/* ========== EJERCICIO 2 ========== */
+.ejercicio2 {
+    flex-direction: column-reverse; /* En columna y al revés: del 10 al 1 */
+}
+
+
+/* ========== EJERCICIO 3 ========== */
+.ejercicio3 {
+    height: 100vh;
+    flex-wrap: wrap; /* Si no caben en la fila, bajan a la siguiente */
+}
+
+.ejercicio3 div {
+    width: 33.33%; /* 3 divs por fila */
+}
+
+
+/* ========== EJERCICIO 4 ========== */
+.ejercicio4 div {
+    flex: 1; /* Todos ocupan el mismo ancho */
+}
+
+/* Por defecto todos tienen order: 0 */
+.ejercicio4 .c5 {
+    order: -1; /* Menor que 0: se pone el primero */
+}
+
+.ejercicio4 .c6 {
+    order: 1; /* Mayor que 0: se pone el último */
+}
+
+
+/* ========== EJERCICIO 5 ========== */
+.ejercicio5 {
+    height: 100vh;
+    flex-direction: column;
+    justify-content: space-between; /* Reparte el espacio libre entre los divs */
+}
+
+.ejercicio5 div {
+    font-size: 14px;
+    padding: 2px;
+}
+
+
+/* ========== EJERCICIO 6 ========== */
+.ejercicio6 {
+    height: 100vh;
+    align-items: baseline; /* Alinea los números por su base, como en un renglón */
+}
+
+/* Cambiamos el tamaño de algunos números para que se note */
+.ejercicio6 .c1  { font-size: 16px; }
+.ejercicio6 .c3  { font-size: 55px; }
+.ejercicio6 .c4  { font-size: 85px; }
+.ejercicio6 .c5  { font-size: 10px; }
+.ejercicio6 .c10 { font-size: 36px; }
+
+
+/* ========== EJERCICIO 7 ========== */
+.ejercicio7 {
+    height: 100vh;
+    flex-wrap: wrap;
+    align-content: center;   /* Junta las filas en el centro (vertical) */
+    justify-content: center; /* Centra el 10 en su fila (horizontal) */
+}
+
+.ejercicio7 div {
+    width: 33.33%;
+}
+
+
+/* ========== EJERCICIO 8 ========== */
+.ejercicio8 {
+    height: 100vh;
+    align-items: flex-start; /* Todos arriba */
+}
+
+.ejercicio8 div {
+    flex: 1;
+}
+
+/* align-self cambia la alineación de un solo div */
+.ejercicio8 .c2 {
+    align-self: stretch; /* Se estira a todo el alto */
+}
+
+.ejercicio8 .c6 {
+    align-self: center; /* En el centro */
+}
+
+.ejercicio8 .c9 {
+    align-self: flex-end; /* Abajo */
+    padding-bottom: 25px; /* En la imagen el 9 es un poco más alto */
+}
+
+
+/* ========== EJERCICIO 9 ========== */
+.ejercicio9 {
+    border: none; /* En la imagen no tiene borde rojo */
+}
+
+.ejercicio9 div {
+    flex: 1; /* Cada div ocupa 1 parte */
+    font-size: 20px;
+}
+
+.ejercicio9 .c2 {
+    flex: 2; /* El doble que los demás */
+}
+
+.ejercicio9 .c5 {
+    flex: 3; /* El triple que los demás */
+}
+
+
+/* ========== EJERCICIO 10 ========== */
+.ejercicio10 {
+    height: 100vh;
+    flex-direction: column;
+    flex-wrap: wrap; /* Si no caben en la columna, pasan a otra columna */
+}
+
+.ejercicio10 div {
+    width: 50%; /* 2 columnas */
+    font-size: 20px;
+}
+
+/* Aquí flex indica el alto aproximado, porque estamos en columna */
+.ejercicio10 .c1 { flex: 25%; }
+.ejercicio10 .c2 { flex: 25%; }
+.ejercicio10 .c3 { flex: 33%; }
+.ejercicio10 .c4 { flex: 10%; }
+.ejercicio10 .c5 { flex: 50%; } /* Ya no cabe: empieza la segunda columna */
+.ejercicio10 .c6 { flex: 50%; }

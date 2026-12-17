@@ -8,8 +8,8 @@ body {
     display: flex;
     margin: auto;
     background:whitesmoke;
-    width: 500px;
-    height:400px;
+    height: 400px;
+    width: 600px;
     border: solid;
     border-color: red;
     text-align: center;
@@ -56,8 +56,8 @@ body {
     display: flex;
     margin: auto;
     background:whitesmoke;
-    width: 500px;
-    height:400px;
+    height: 400px;
+    width: 600px;
     border: solid;
     border-color: red;
     text-align: center;
@@ -111,21 +111,21 @@ body {
     margin: auto;
     margin-top: 20px;
     background:whitesmoke;
-    width: 500px;
-    height:400px;
+    height: 400px;
+    width: 600px;
     border: solid;
     border-color: red;
-    flex-direction: row;
     flex-wrap: wrap;
 }
 
 .caja3 p {
     color: wheat;
     font-size: 40px;
-}
+    text-align: center;
+    margin: 0;}
 
 .caja3 div {
-    width: 33%;
+    width: 33.33%;
 }
 
 .cajitas1 {
@@ -157,4 +157,180 @@ body {
 }
 .cajitas10 {
     background-color: palevioletred;
+}
+/* Ejercicio 4 */
+.caja4{
+    display: flex;
+    margin: auto;
+    margin-top: 20px;
+    background:whitesmoke;
+    width: 600px;
+    border: solid;
+    border-color: red;
+}
+
+.caja4 p {
+    color: wheat;
+    font-size: 40px;
+    text-align: center;
+    margin: 0;}
+
+.caja4 div {
+    flex: 1;
+}
+
+.cubo1 {
+    background-color: blueviolet;
+    order: 2;
+}
+.cubo2 {
+    background-color: blue;
+    order: 3;
+}
+.cubo3 {
+    background-color: green;
+    order: 4;
+}
+.cubo4 {
+    background-color: yellow;
+    order: 5;
+}
+.cubo5 {
+    background-color: orange;
+    order: 1;
+}
+.cubo6 {
+    background-color: red;
+    order: 10;
+}
+.cubo7 {
+    background-color: pink;
+    order: 6;
+}
+.cubo8 {
+    background-color: grey;
+    order: 7;
+}
+.cubo9 {
+    background-color: purple;
+    order: 8;
+}
+.cubo10 {
+    background-color: palevioletred;
+    order: 9;
+}
+
+/* Ejercicio 5 */
+.caja5{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 20px;
+    background:whitesmoke;
+    height: 400px;
+    width: 600px;
+    border: solid;
+    border-color: red;
+}
+
+.caja5 p {
+    color: wheat;
+    font-size: 20px;
+    text-align: center;
+    margin: 0;
+}
+
+.caja5 div {
+    height: 20px;
+}
+
+.linea1 {
+    background-color: blueviolet;
+}
+.linea2 {
+    background-color: blue;
+}
+.linea3 {
+    background-color: green;
+}
+.linea4 {
+    background-color: yellow;
+}
+.linea5 {
+    background-color: orange;
+}
+.linea6 {
+    background-color: red;
+}
+.linea7 {
+    background-color: pink;
+}
+.linea8 {
+    background-color: grey;
+}
+.linea9 {
+    background-color: purple;
+}
+.linea10 {
+    background-color: palevioletred;
+}
+
+/* Ejercicio 6 */
+.caja6{
+    display: flex;
+    margin: auto;
+    align-items: baseline;
+    margin-top: 20px;
+    background:whitesmoke;
+    width: 600px;
+    height: 400px;
+    border: solid;
+    border-color: red;
+}
+
+.caja6 p {
+    color: wheat;
+    text-align: center;
+    margin: 0;}
+
+.bloque1 {
+    background-color: blueviolet;
+    font-size: 30px;
+}
+.bloque2 {
+    background-color: blue;
+    font-size: 60px;
+}
+.bloque3 {
+    background-color: green;
+    font-size: 80px;
+}
+.bloque4 {
+    background-color: yellow;
+    font-size: 100px;
+}
+.bloque5 {
+    background-color: orange;
+    font-size: 20px;
+}
+.bloque6 {
+    background-color: red;
+    font-size: 60px;
+}
+.bloque7 {
+    background-color: pink;
+    font-size: 60px;
+}
+.bloque8 {
+    background-color: grey;
+    font-size: 60px;
+}
+.bloque9 {
+    background-color: purple;
+    font-size: 60px;
+}
+.bloque10 {
+    background-color: palevioletred;
+    font-size: 50px;
 }
